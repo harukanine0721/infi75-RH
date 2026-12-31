@@ -20,14 +20,25 @@
 
 ## 键位速查
 
-彩色键上方标注实体键帽，下方标注 Fn 功能。驱动保存的自定义映射可能覆盖默认键位。
+[Windows 默认键位](#windows-默认键位) · [Windows Fn 功能](#windows-fn-功能) · [Mac 默认键位](#mac-默认键位) · [Mac Fn 功能](#mac-fn-功能)
+
+Fn 图中，彩色键上方标注实体键帽，下方标注组合键功能。驱动保存的自定义映射可能覆盖默认键位。
+
+### Windows 默认键位
+
+![Windows 默认键位图](INFI75_RH_Backup/INFI75_RH_默认键位图.png)
+
+### Windows Fn 功能
 
 ![Windows Fn 功能图](INFI75_RH_Backup/INFI75_RH_Windows_Fn功能图.png)
 
-| 系统 | 普通层 | Fn 层 |
-| --- | --- | --- |
-| Windows | [默认键位图](INFI75_RH_Backup/INFI75_RH_默认键位图.png) | [Fn 功能图](INFI75_RH_Backup/INFI75_RH_Windows_Fn功能图.png) |
-| Mac | [默认键位图](INFI75_RH_Backup/INFI75_RH_Mac_默认键位图.png) | [Fn 功能图](INFI75_RH_Backup/INFI75_RH_Mac_Fn功能图.png) |
+### Mac 默认键位
+
+![Mac 默认键位图](INFI75_RH_Backup/INFI75_RH_Mac_默认键位图.png)
+
+### Mac Fn 功能
+
+![Mac Fn 功能图](INFI75_RH_Backup/INFI75_RH_Mac_Fn功能图.png)
 
 ## 刷入与回退
 
